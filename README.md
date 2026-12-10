@@ -6,8 +6,8 @@
 <a href="README.ru.md">Русский</a></p>
 
 <p align="center">
-  <img src="docs/menu-on.png" width="300" alt="Menu with Bolt on">
-  <img src="docs/menu-off.png" width="300" alt="Menu with Bolt off">
+  <img src="docs/menu-on.png" width="328" alt="Menu with Bolt on">
+  <img src="docs/menu-off.png" width="328" alt="Menu with Bolt off">
 </p>
 
 ## What it does

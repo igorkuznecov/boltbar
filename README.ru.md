@@ -6,8 +6,8 @@
 <a href="README.md">English</a></p>
 
 <p align="center">
-  <img src="docs/menu-on.png" width="300" alt="Меню при включённом Bolt">
-  <img src="docs/menu-off.png" width="300" alt="Меню при выключенном Bolt">
+  <img src="docs/menu-on.png" width="328" alt="Меню при включённом Bolt">
+  <img src="docs/menu-off.png" width="328" alt="Меню при выключенном Bolt">
 </p>
 
 ## Что умеет
