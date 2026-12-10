@@ -16,8 +16,6 @@
 - **Limit Charge to 80%** sets the system Charge Limit (System Settings → Battery) to 80% while Bolt is enabled and removes it when Bolt is off. The checkmark stays; the item is gray while the limit is not in effect.
 - **Open at Login** starts Bolt when you log in.
 
-The menu follows the system language: Russian for the languages of the CIS countries, Ukraine, Estonia and Latvia, English for everything else.
-
 ## Requirements
 
 - macOS 13 or later.
