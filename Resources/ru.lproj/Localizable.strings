@@ -1,0 +1,8 @@
+/* Русские строки меню. Ключ — английский текст из кода. */
+
+"Enabled" = "Включено";
+"Limit Charge to 80%" = "Ограничить заряд до 80%";
+"System charge limit on power adapter (System Settings → Battery); applies while Bolt is enabled" = "Системный лимит заряда от сети (Настройки → Аккумулятор); действует, пока Bolt включён";
+"Open at Login" = "Запускать при входе";
+"Allow in System Settings" = "Разрешите в Системных настройках";
+"Quit" = "Выйти";

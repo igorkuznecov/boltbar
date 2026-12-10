@@ -6,17 +6,17 @@
 <a href="README.ru.md">Русский</a></p>
 
 <p align="center">
-  <img src="docs/menu-on.png" width="328" alt="Menu with Bolt on">
-  <img src="docs/menu-off.png" width="328" alt="Menu with Bolt off">
+  <img src="docs/menu-on-en.png" width="286" alt="Menu with Bolt on">
+  <img src="docs/menu-off-en.png" width="286" alt="Menu with Bolt off">
 </p>
 
 ## What it does
 
-The menu is in Russian.
+- **Enabled** keeps the Mac awake: display, idle and system sleep (`caffeinate -dimsu`). Bolt reopens in the state it was in when it quit.
+- **Limit Charge to 80%** sets the system Charge Limit (System Settings → Battery) to 80% while Bolt is enabled and removes it when Bolt is off. The checkmark stays; the item is gray while the limit is not in effect.
+- **Open at Login** starts Bolt when you log in.
 
-- **Включено** (On) keeps the Mac awake: display, idle and system sleep (`caffeinate -dimsu`). Bolt reopens in the state it was in when it quit.
-- **Ограничить заряд до 80%** (Limit charge to 80%) sets the system Charge Limit (System Settings → Battery) to 80% while Bolt is on and removes it when Bolt is off. The checkmark stays; the item is gray while the limit is not in effect.
-- **Запускать при входе** (Open at login) starts Bolt when you log in.
+The menu follows the system language: Russian for the languages of the CIS countries, Ukraine, Estonia and Latvia, English for everything else.
 
 ## Requirements
 

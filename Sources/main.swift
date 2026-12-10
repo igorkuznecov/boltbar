@@ -28,22 +28,22 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
 
         let menu = NSMenu()
-        activeItem = NSMenuItem(title: "Включено", action: #selector(toggle), keyEquivalent: "")
+        activeItem = NSMenuItem(title: localized("Enabled"), action: #selector(toggle), keyEquivalent: "")
         activeItem.target = self
         menu.addItem(activeItem)
         menu.addItem(.separator())
         if chargeLimit != nil {
-            let item = NSMenuItem(title: "Ограничить заряд до 80%", action: #selector(toggleChargeLimit), keyEquivalent: "")
+            let item = NSMenuItem(title: localized("Limit Charge to 80%"), action: #selector(toggleChargeLimit), keyEquivalent: "")
             item.target = self
-            item.toolTip = "Системный лимит заряда от сети (Настройки → Аккумулятор); действует, пока Bolt включён"
+            item.toolTip = localized("System charge limit on power adapter (System Settings → Battery); applies while Bolt is enabled")
             menu.addItem(item)
             chargeLimitItem = item
         }
-        loginItem = NSMenuItem(title: "Запускать при входе", action: #selector(toggleLoginItem), keyEquivalent: "")
+        loginItem = NSMenuItem(title: localized("Open at Login"), action: #selector(toggleLoginItem), keyEquivalent: "")
         loginItem.target = self
         menu.addItem(loginItem)
         menu.addItem(.separator())
-        let quitItem = NSMenuItem(title: "Выйти", action: #selector(quit), keyEquivalent: "q")
+        let quitItem = NSMenuItem(title: localized("Quit"), action: #selector(quit), keyEquivalent: "q")
         quitItem.target = self
         menu.addItem(quitItem)
         menu.delegate = self
@@ -152,7 +152,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         let loginStatus = SMAppService.mainApp.status
         show(loginItem, checked: loginStatus == .enabled, gray: loginStatus != .enabled)
         if #available(macOS 14.4, *) {
-            loginItem.subtitle = loginStatus == .requiresApproval ? "Разрешите в Системных настройках" : nil
+            loginItem.subtitle = loginStatus == .requiresApproval ? localized("Allow in System Settings") : nil
         }
         if let chargeLimitItem {
             // Галочка — выбор пользователя; серый — правило сейчас не действует (Bolt выключен)
